@@ -1,0 +1,83 @@
+Package: adguardhome
+Version: 0.107.71-1
+Architecture: amd64
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 32985
+Depends: ca-certificates, adduser
+Homepage: https://github.com/AdguardTeam/AdGuardHome
+Priority: optional
+Section: net
+Filename: pool/main/a/adguardhome/adguardhome_0.107.71-1_amd64.deb
+Size: 7574508
+SHA256: c534126feb1798e5136a1434b5c6d99b5ecc90ee459570709712f34bfe209cee
+SHA1: 6826daf57e873848486abd0cd377d88eaa61293b
+MD5sum: c872308eec6c8750776be31f3882a949
+Description: Network-wide ads & trackers blocking DNS server
+ AdGuard Home is a network-wide software for blocking ads and tracking.
+ After you set it up, it'll cover ALL your home devices, and you don't
+ need any client-side software for that.
+
+Package: blocky
+Version: 0.28.2-4
+Architecture: amd64
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 27548
+Depends: ca-certificates, adduser
+Homepage: https://github.com/0xERR0R/blocky
+Priority: optional
+Section: net
+Filename: pool/main/b/blocky/blocky_0.28.2-4_amd64.deb
+Size: 7308940
+SHA256: f1a54e72c2474ab1b56ab4ad4e9e60318be8c9c115ae23ee76ac65a97435b63f
+SHA1: 4aedbaa00b99d91e1c9d4b01e09eba37efc1ee89
+MD5sum: bbe892ca6ae53c1246c9d04c7813b82c
+Description: Fast and lightweight DNS proxy as ad-blocker for local network
+ Blocky is a DNS proxy and ad-blocker for the local network written in Go.
+ It features:
+  - Blocking of ads and trackers using domain lists
+  - DNS over HTTPS (DoH) support
+  - Custom DNS resolution for local domains
+  - Caching
+  - Query logging
+
+Package: flowgate
+Version: 1.1.3-1
+Architecture: all
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 124
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: python3, python3-yaml, curl, blocky | adguardhome, angie | nginx, angie | libnginx-mod-stream, angie | certbot, angie | python3-certbot-nginx
+Homepage: https://github.com/crims0n/flowgate
+Priority: optional
+Section: net
+Filename: pool/main/f/flowgate/flowgate_1.1.3-1_all.deb
+Size: 23504
+SHA256: 07f26989ef56efc4e085399d6e6d8aa378a1a24aa1dbcc6eed16e529d42fc3ea
+SHA1: 288d90c0c25b8e243a55690bf09637d0e3f2fc34
+MD5sum: 948d2be322eca93e21a940f1de670acc
+Description: Network Flow Controller (DNS & Proxy Manager)
+ Modern CLI tool for managing network flow infrastructure (DNS & Proxy).
+ Supports Nginx/Angie (Layer 4 & 7) and Blocky/AdGuardHome (DNS).
+ Automatically manages SSL certificates via Certbot (for Nginx) or
+ native ACME (Angie).
+
+Package: flowgate-web
+Source: flowgate
+Version: 1.1.3-1
+Architecture: all
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 99
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: flowgate, python3, python3-fastapi, python3-uvicorn, python3-jinja2, python3-multipart, python3-passlib, python3-bcrypt, python3-pyotp, python3-itsdangerous
+Homepage: https://github.com/crims0n/flowgate
+Priority: optional
+Section: net
+Filename: pool/main/f/flowgate/flowgate-web_1.1.3-1_all.deb
+Size: 22392
+SHA256: 71358131cf753fc71d858aa605925c3c2ac4c51c98c6b8bfd2433ce19d60f7a7
+SHA1: 61725d5bde8bad99950f3bd90bda516da79ab161
+MD5sum: 3af0465eee9c161ca2cb0defe443ee0a
+Description: Web UI for Flowgate
+ Simple web dashboard to manage domains and services for Flowgate.
+ Provides a graphical interface for the flowgate CLI tool.
+

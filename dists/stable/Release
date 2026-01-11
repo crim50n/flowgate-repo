@@ -1,0 +1,37 @@
+Origin: flowgate
+Label: flowgate
+Codename: stable
+Date: Sun, 11 Jan 2026 19:10:30 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Flowgate APT Repository
+MD5Sum:
+ 135a52a9c7ebeedeb3fb67aa508e9bd6 3232 main/binary-amd64/Packages
+ 09bba2a8559df396ce233772b070131f 1466 main/binary-amd64/Packages.gz
+ 30aa4ae50f7215874b40d8b2619930b6 106 main/binary-amd64/Release
+ 7a55b2a1862c932df1e7d2ab7bcb772f 1719 main/binary-arm64/Packages
+ e57a26c65150d190f951491800b1103f 878 main/binary-arm64/Packages.gz
+ 0de26c9fb8122060b44a0a506dce654c 106 main/binary-arm64/Release
+ ee7d1321b8cfa4e16dc9c536e415dfca 3482 main/source/Sources
+ 3a43f9ade727025f4b08d52560d0da5b 1380 main/source/Sources.gz
+ 83501ad1a79a5fc2b9a5e182b5c3dda5 107 main/source/Release
+SHA1:
+ 761fcc9523172319470d11940173d7e71b5df6c6 3232 main/binary-amd64/Packages
+ 92b06c91fcbfc90ae00692e391751d98ea9fa2b2 1466 main/binary-amd64/Packages.gz
+ c22ca82dcdd7e02634d0513a9e676e79fce4ac55 106 main/binary-amd64/Release
+ 70b345a63e2c1f58796918e88d8b1ba4f2980b17 1719 main/binary-arm64/Packages
+ a5396773eebb72c069c1cfaf4bdaff0e8b12096c 878 main/binary-arm64/Packages.gz
+ 3b030ed687acfab6380d89617e55729ebd21b220 106 main/binary-arm64/Release
+ e2e452eb31817d7c63ba02a82ba2f4a66f59f042 3482 main/source/Sources
+ bfc73dfd4c80b6abef68bab77c9aa4f161edecbf 1380 main/source/Sources.gz
+ da839c4052354b27f2094a7caa7184a6dca86c09 107 main/source/Release
+SHA256:
+ 3ef38317efba0a62b50d280c255cc9aa5f4f177d25ed3fdf09f3c21f283e6f1e 3232 main/binary-amd64/Packages
+ cbe7c224cd5847829a8d822969670a7812b93ff7631e8d9962653fa64a3006b1 1466 main/binary-amd64/Packages.gz
+ f8602dc0899ba544aca96c6ba7b8c4084a8c3c3fc8a46e634c02f89400f93f01 106 main/binary-amd64/Release
+ 975c7b2b762d5cb0a713e13eb62c1a9fdc40dfff20ad0c56185facea67970c26 1719 main/binary-arm64/Packages
+ 5e096c2d4ef820a7c393f92677c219edeb70555e1ccef1e4d7769d70677f2779 878 main/binary-arm64/Packages.gz
+ 915102fbdbd204d8ffa6697b72dad6f0596915029fa8a2fa386518dd3d5985cf 106 main/binary-arm64/Release
+ 355c07e68aad08803597a3c98ffd94d898be49952ce0822e96664fe07030f6b6 3482 main/source/Sources
+ 17120ddf083d6448c5eb3ee288bbe52ed6e9e20f0eddbb47ae8e652a10c709a6 1380 main/source/Sources.gz
+ 9074b0e30651528fbfd0a97c23b9eb864d160bd8a2ec024956c011f1ea5021ae 107 main/source/Release

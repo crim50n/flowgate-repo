@@ -1,0 +1,7 @@
+Origin: flowgate
+Label: flowgate
+Codename: stable
+Architectures: amd64 arm64 source
+Components: main
+Description: Flowgate APT Repository
+SignWith: EC20F18C68B62F6C

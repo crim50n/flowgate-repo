@@ -1,0 +1,41 @@
+Package: flowgate
+Version: 1.1.3-1
+Architecture: all
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 124
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: python3, python3-yaml, curl, blocky | adguardhome, angie | nginx, angie | libnginx-mod-stream, angie | certbot, angie | python3-certbot-nginx
+Homepage: https://github.com/crims0n/flowgate
+Priority: optional
+Section: net
+Filename: pool/main/f/flowgate/flowgate_1.1.3-1_all.deb
+Size: 23504
+SHA256: 07f26989ef56efc4e085399d6e6d8aa378a1a24aa1dbcc6eed16e529d42fc3ea
+SHA1: 288d90c0c25b8e243a55690bf09637d0e3f2fc34
+MD5sum: 948d2be322eca93e21a940f1de670acc
+Description: Network Flow Controller (DNS & Proxy Manager)
+ Modern CLI tool for managing network flow infrastructure (DNS & Proxy).
+ Supports Nginx/Angie (Layer 4 & 7) and Blocky/AdGuardHome (DNS).
+ Automatically manages SSL certificates via Certbot (for Nginx) or
+ native ACME (Angie).
+
+Package: flowgate-web
+Source: flowgate
+Version: 1.1.3-1
+Architecture: all
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 99
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: flowgate, python3, python3-fastapi, python3-uvicorn, python3-jinja2, python3-multipart, python3-passlib, python3-bcrypt, python3-pyotp, python3-itsdangerous
+Homepage: https://github.com/crims0n/flowgate
+Priority: optional
+Section: net
+Filename: pool/main/f/flowgate/flowgate-web_1.1.3-1_all.deb
+Size: 22392
+SHA256: 71358131cf753fc71d858aa605925c3c2ac4c51c98c6b8bfd2433ce19d60f7a7
+SHA1: 61725d5bde8bad99950f3bd90bda516da79ab161
+MD5sum: 3af0465eee9c161ca2cb0defe443ee0a
+Description: Web UI for Flowgate
+ Simple web dashboard to manage domains and services for Flowgate.
+ Provides a graphical interface for the flowgate CLI tool.
+

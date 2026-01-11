@@ -1,0 +1,5 @@
+Component: main
+Origin: flowgate
+Label: flowgate
+Architecture: amd64
+Description: Flowgate APT Repository
